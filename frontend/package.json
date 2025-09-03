@@ -1,0 +1,29 @@
+{
+  "name": "cesizenrn-frontend",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "private": true,
+  "scripts": {
+    "start": "expo start --clear",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "lint": "eslint .",
+    "postinstall": "node scripts/patch-expo-cors.js"
+  },
+  "dependencies": {
+    "@expo/cli": "0.18.26",
+    "axios": "^1.7.2",
+    "expo": "~51.0.39",
+    "expo-av": "~14.0.7",
+    "expo-image": "~1.13.0",
+    "expo-router": "^3.5.16",
+    "expo-secure-store": "~13.0.2",
+    "react": "18.2.0",
+    "react-native": "0.74.5"
+  },
+  "devDependencies": {
+    "@types/react": "~18.2.66",
+    "@types/react-native": "~0.73.0",
+    "typescript": "~5.3.3"
+  }
+}
